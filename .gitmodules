@@ -1,0 +1,3 @@
+[submodule "envelope_budgeting"]
+	path = envelope_budgeting
+	url = https://github.com/StarkX18/envelope_budgeting.git
